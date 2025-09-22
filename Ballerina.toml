@@ -1,0 +1,8 @@
+[package]
+org = "puneetmakwana"
+name = "mondayafternoon"
+version = "0.1.0"
+title = "MondayAfternoon"
+
+[build-options]
+sticky = true
